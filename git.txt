@@ -91,7 +91,7 @@ git remote set-url origin <NEW_GIT_URL_HERE>
 .gitignore (jo file git mein na dalna ho) 
 I.e .venv
 
-
+git rm -r --cached .
 
 
 
